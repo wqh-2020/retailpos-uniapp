@@ -1,0 +1,94 @@
+{
+  "pages": [
+    {
+      "path": "pages/cashier/index",
+      "style": {
+        "navigationBarTitleText": "收银台",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/products/index",
+      "style": {
+        "navigationBarTitleText": "商品管理",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/members/index",
+      "style": {
+        "navigationBarTitleText": "会员管理",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/orders/index",
+      "style": {
+        "navigationBarTitleText": "订单管理",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/reports/index",
+      "style": {
+        "navigationBarTitleText": "报表统计"
+      }
+    },
+    {
+      "path": "pages/settings/index",
+      "style": {
+        "navigationBarTitleText": "系统设置"
+      }
+    },
+    {
+      "path": "pages/login/index",
+      "style": {
+        "navigationBarTitleText": "登录"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "聚买买零售收银系统",
+    "navigationBarBackgroundColor": "#4CAF50",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#4CAF50",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/cashier/index",
+        "text": "收银台",
+        "iconPath": "static/tab-cashier.png",
+        "selectedIconPath": "static/tab-cashier-active.png"
+      },
+      {
+        "pagePath": "pages/products/index",
+        "text": "商品",
+        "iconPath": "static/tab-products.png",
+        "selectedIconPath": "static/tab-products-active.png"
+      },
+      {
+        "pagePath": "pages/members/index",
+        "text": "会员",
+        "iconPath": "static/tab-members.png",
+        "selectedIconPath": "static/tab-members-active.png"
+      },
+      {
+        "pagePath": "pages/orders/index",
+        "text": "订单",
+        "iconPath": "static/tab-orders.png",
+        "selectedIconPath": "static/tab-orders-active.png"
+      },
+      {
+        "pagePath": "pages/reports/index",
+        "text": "报表",
+        "iconPath": "static/tab-reports.png",
+        "selectedIconPath": "static/tab-reports-active.png"
+      }
+    ]
+  }
+}
